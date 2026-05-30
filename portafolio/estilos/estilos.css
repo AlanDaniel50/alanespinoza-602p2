@@ -1,0 +1,164 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+header{
+    height:240px;
+
+    background-image:url(../img/banners.jpeg);
+    background-size:600px 320px;
+    background-repeat:repeat-x;
+    border: 10px solid #E7B66D;
+    display: flex;
+}
+
+header .foto img{
+	height: 200px;
+	width: 200px;
+	background-color: green;
+	margin: 10px;
+	border: 3px solid #C98E4A;
+}
+
+header .texto{
+	height: 200px;
+	width: 610px;
+	color: white;
+	margin: 10px;
+	font-size: 15px;
+	justify-items: center;
+}
+
+header h2{
+	margin-top: 20px;
+	font-size: 30px;
+}
+
+main{
+    min-height:80vh;
+    background-image:url(../img/fondo.jpg);
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    position:relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+main .titulo{
+	background-color: red;
+	padding: 10px 20px;
+	margin-top: 30px;
+	background-image: url(../img/fondotitulo.jpeg);
+	border: 3px solid #C98E4A;
+	color: white;
+}
+
+main .actividades{
+	margin-top: 30px;
+	background-color: red;
+	width: 90%;
+	padding: 20px;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	gap: 20px;
+	align-items: center;
+	background-image: url(../img/fondoplaya.png);
+	border: 3px solid lightblue;
+}
+
+main .actividades a{
+	display: block;
+    width: 250px;
+    height: 150px;
+    background-color: green;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+main .actividades img{
+	width: 100%;
+	height: 100%;
+	filter: grayscale(80%);
+}
+
+main .actividades img:hover{
+	filter: grayscale(0%);
+	border: 2px solid white;
+}
+
+footer{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 15px 0px;
+}
+
+footer .mrs{
+	color: #d8e2dc;
+	font-family: sans-serif;
+	font-weight: bold;
+	margin-bottom: 5px;
+	margin-top: 0;
+}
+
+footer a{
+color: #d8e2dc;
+display: inline-block;
+margin: 10px 15px;
+text-decoration: none;
+}
+
+footer a:hover{
+	color: white;
+}
+
+footer .mrs:hover{
+	color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    height:120px;
+
+    background-image:url(../img/banners.jpeg);
+    background-size:300px 160px;
+    background-repeat:repeat-x;
+    border: 10px solid #E7B66D;
+    display: flex;
+    font-size: 25px;
+	text-align: center;
+	padding: 25px;
+	color: #d8e2dc;
+
+}
+
+

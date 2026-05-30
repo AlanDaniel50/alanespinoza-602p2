@@ -1,0 +1,44 @@
+body{
+	background: skyblue;font-family: verdana;
+}
+
+header, main, footer{
+	background: white;
+	width: 70%;
+	margin: 10px auto;
+	padding: 15px;
+	border-radius: 20px;
+}
+
+/*Centrar texto en header y footer*/
+
+header, footer{text-align: center}
+
+/*texto de caja main, justificado 
+y con mayor interlineado*/
+
+main p{text-align: justify;
+line-height: 32px
+}
+main:hover{background: steelblue;
+color: white}
+
+footer:hover{background: lightblue;
+color: white;}
+
+header:hover{background: grey;
+color: white;}
+
+footer a{
+	background-color: lightskyblue;
+	padding: 8px 15px;
+	text-decoration: none;
+	font-size: 20px;
+	color: black;
+	border: 2px solid black;
+}
+
+footer a:hover{
+	border: 2px solid white;
+	color: white;
+}
